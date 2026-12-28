@@ -1,4 +1,4 @@
-# SalesCast
+﻿# SalesCast
 
 SalesCast is a full-stack sales forecasting and analytics platform. A FastAPI backend ingests transactional sales data, trains and serves a forecasting model, and exposes analytics through a documented REST API. A Next.js frontend presents the results as an interactive dashboard. The system can be run as two separate development servers, or packaged as a single deployable unit in which FastAPI serves the statically exported frontend.
 
@@ -254,7 +254,7 @@ The application accepts tabular sales data in CSV or Excel format. The dataset m
 - Maximum file size: 350 MB (configurable via `SF_MAX_UPLOAD_MB` environment variable)
 - Supported formats: CSV (.csv), Excel (.xlsx, .xls)
 - Files are streamed to temporary storage during upload to avoid memory issues
-- Large datasets (>100 MB) may take longer to process during model retraining
+- Large datasets (> 100 MB) may take longer to process during model retraining
 
 **Memory Considerations:**
 - A 350 MB CSV file can consume 1-2 GB of RAM after parsing with pandas
