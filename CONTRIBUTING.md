@@ -1,6 +1,6 @@
 # Contributing to Sales Forecasting
 
-Thank you for your interest in contributing to the Sales Forecasting project! We welcome contributions from the community.
+Thank you for your interest in contributing to the Sales Forecasting project! We welcome contributions from the community. Please Do Not COPY THE EXACT VERSION OF THIS!
 
 ## Table of Contents
 
