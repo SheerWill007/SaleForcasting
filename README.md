@@ -1,4 +1,4 @@
-# SalesCast
+﻿# SalesCast
 
 SalesCast is a full-stack sales forecasting and analytics platform. A FastAPI backend ingests transactional sales data, trains and serves a forecasting model, and exposes analytics through a documented REST API. A Next.js frontend presents the results as an interactive dashboard. The system can be run as two separate development servers, or packaged as a single deployable unit in which FastAPI serves the statically exported frontend.
 
@@ -28,7 +28,7 @@ SalesCast is a full-stack sales forecasting and analytics platform. A FastAPI ba
 
 ## 1. Overview
 
-SalesCast turns historical sales records into actionable insight. It answers three questions:
+SalesCast turns historical sales records into clear, actionable insight. It answers three questions:
 
 - What has happened? Aggregated analytics over the loaded dataset.
 - What is likely to happen? Forward-looking sales forecasts produced by a trained model.
