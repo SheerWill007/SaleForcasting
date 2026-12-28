@@ -1,4 +1,4 @@
-# SalesCast
+﻿# SalesCast
 
 SalesCast is a full-stack sales forecasting and analytics platform. A FastAPI backend ingests transactional sales data, trains and serves a forecasting model, and exposes analytics through a documented REST API. A Next.js frontend presents the results as an interactive dashboard. The system can be run as two separate development servers, or packaged as a single deployable unit in which FastAPI serves the statically exported frontend.
 
@@ -236,7 +236,7 @@ In development, the Swagger interface is reachable through the frontend origin (
 
 ## 10. Forecasting Model
 
-**Lifecycle.** The model is trained on first start and persisted to `SF_MODEL_DIR` as `model.joblib`. On later starts the persisted file is loaded rather than retrained. To force retraining, delete the model file (or the model volume under Docker) and restart the application.
+**Lifecycle.** The model is trained on first start and persisted to `SF_MODEL_DIR` as `model.joblib`. On later starts the persisted file is loaded rather than retrained. To force retraining, delete `model.joblib` (or the model volume under Docker) and restart the application.
 
 **Evaluation.** The evaluation view reports model quality and a month-by-month comparison of actual and predicted values, allowing a reader to see precisely where the model performs well and where it does not.
 
