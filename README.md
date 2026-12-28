@@ -1,4 +1,4 @@
-# SalesCast
+﻿# SalesCast
 
 SalesCast is a full-stack sales forecasting and analytics platform. A FastAPI backend ingests transactional sales data, trains and serves a forecasting model, and exposes analytics through a documented REST API. A Next.js frontend presents the results as an interactive dashboard. The system can be run as two separate development servers, or packaged as a single deployable unit in which FastAPI serves the statically exported frontend.
 
@@ -90,7 +90,7 @@ SalesCast is organised as two cooperating applications.
 
 For local development:
 
-- Python 3.12 or later
+- Python 3.12 or later (3.11 may work but is untested)
 - Node.js 22 or later, with npm
 - Git
 
