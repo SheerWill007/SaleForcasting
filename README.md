@@ -1,4 +1,4 @@
-# SalesCast
+﻿# SalesCast
 
 SalesCast is a full-stack sales forecasting and analytics platform. A FastAPI backend ingests transactional sales data, trains and serves a forecasting model, and exposes analytics through a documented REST API. A Next.js frontend presents the results as an interactive dashboard. The system can be run as two separate development servers, or packaged as a single deployable unit in which FastAPI serves the statically exported frontend.
 
@@ -43,7 +43,7 @@ The application ships with a generated sample dataset in the style of the well-k
 - **Model evaluation.** A dedicated evaluation view that reports model quality, including month-by-month comparison of actual and predicted values.
 - **Data upload.** Users can supply their own dataset; uploads are stored separately from the bundled sample data.
 - **Self-bootstrapping data.** If the sample dataset is absent, the backend generates it on demand using the bundled generator script.
-- **Self-documenting API.** Interactive Swagger documentation and an OpenAPI schema are served by the backend.
+- **Self-documenting API.** Interactive Swagger UI and an OpenAPI schema are served by the backend at `/docs` and `/openapi.json`.
 - **Two run modes.** A hot-reloading development setup, and a single-process production setup in which one server delivers both the API and the user interface.
 - **Containerised deployment.** A multi-stage Dockerfile and a Compose definition with persistent volumes.
 - **Automated tests.** A pytest suite covering the API.
