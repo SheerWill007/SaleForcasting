@@ -1,4 +1,4 @@
-# SalesCast
+﻿# SalesCast
 
 SalesCast is a full-stack sales forecasting and analytics platform. A FastAPI backend ingests transactional sales data, trains and serves a forecasting model, and exposes analytics through a documented REST API. A Next.js frontend presents the results as an interactive dashboard. The system can be run as two separate development servers, or packaged as a single deployable unit in which FastAPI serves the statically exported frontend.
 
@@ -359,7 +359,7 @@ The sample dataset is excluded because it is regenerated on demand by `backend/s
 | Frontend shows no data in development | The backend is not running, or `API_URL` is wrong. | Confirm the backend responds at `/api/health` and that `API_URL` matches its address. |
 | Production build serves an API-only application | `SF_FRONTEND_DIST` does not point to a built `out/` directory. | Run `npm run build` in `frontend/` and set `SF_FRONTEND_DIST` to the resulting directory. |
 | `npm ci` fails during local or Docker build | `package-lock.json` is missing or out of sync with `package.json`. | Run `npm install` locally to regenerate the lock file, commit it, and rebuild. Also confirm that every dependency version in `package.json` is a published release. |
-| Stale predictions after changing data | The persisted model was trained on the previous data. | Delete `model.joblib` (or the model volume) and restart to retrain. |
+| Stale predictions after changing data | The persisted model was trained on the previous data. | Remove `model.joblib` (or the model volume) and restart; the model retrains automatically. |
 | `ModuleNotFoundError` when running tests | Tests were launched from the wrong directory. | Run `pytest` from the `backend` directory. |
 
 ## 16. Reference Materials
