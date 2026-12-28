@@ -1,4 +1,4 @@
-# SalesCast
+﻿# SalesCast
 
 SalesCast is a full-stack sales forecasting and analytics platform. A FastAPI backend ingests transactional sales data, trains and serves a forecasting model, and exposes analytics through a documented REST API. A Next.js frontend presents the results as an interactive dashboard. The system can be run as two separate development servers, or packaged as a single deployable unit in which FastAPI serves the statically exported frontend.
 
@@ -364,7 +364,7 @@ The sample dataset is excluded because it is regenerated on demand by `backend/s
 
 ## 16. Reference Materials
 
-The repository root contains the original analysis that preceded the application: a Jupyter notebook documenting the initial exploration and modelling work, and a Power BI report presenting the same data. They are retained for reference only and are not required to build, run or deploy the application. Both are excluded from the Docker image.
+The repository root contains the original analysis that preceded the application: a Jupyter notebook documenting the initial exploration and modelling work, and a Power BI report presenting the same data. They are retained for reference only and are not required to build, run or deploy the application. Both are excluded from the Docker image and are not required to run the application.
 
 ---
 
