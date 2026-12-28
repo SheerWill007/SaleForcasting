@@ -1,4 +1,4 @@
-# SalesCast
+﻿# SalesCast
 
 SalesCast is a full-stack sales forecasting and analytics platform. A FastAPI backend ingests transactional sales data, trains and serves a forecasting model, and exposes analytics through a documented REST API. A Next.js frontend presents the results as an interactive dashboard. The system can be run as two separate development servers, or packaged as a single deployable unit in which FastAPI serves the statically exported frontend.
 
@@ -355,7 +355,7 @@ The sample dataset is excluded because it is regenerated on demand by `backend/s
 | Symptom | Likely cause | Resolution |
 |---|---|---|
 | Slow first request or first start | The sample data is being generated and the model trained. | Wait a few seconds. This occurs only once per fresh data and model directory. |
-| Browser reports a CORS error | The frontend origin is not in the allowed list. | Set `SF_CORS_ORIGINS` to include the frontend origin and restart the backend. |
+| Browser reports a CORS error | The frontend origin is not in the allowed list. | Add the frontend origin to `SF_CORS_ORIGINS` and restart the backend. |
 | Frontend shows no data in development | The backend is not running, or `API_URL` is wrong. | Confirm the backend responds at `/api/health` and that `API_URL` matches its address. |
 | Production build serves an API-only application | `SF_FRONTEND_DIST` does not point to a built `out/` directory. | Run `npm run build` in `frontend/` and set `SF_FRONTEND_DIST` to the resulting directory. |
 | `npm ci` fails during local or Docker build | `package-lock.json` is missing or out of sync with `package.json`. | Run `npm install` locally to regenerate the lock file, commit it, and rebuild. Also confirm that every dependency version in `package.json` is a published release. |
