@@ -1,4 +1,4 @@
-# SalesCast
+﻿# SalesCast
 
 SalesCast is a full-stack sales forecasting and analytics platform. A FastAPI backend ingests transactional sales data, trains and serves a forecasting model, and exposes analytics through a documented REST API. A Next.js frontend presents the results as an interactive dashboard. The system can be run as two separate development servers, or packaged as a single deployable unit in which FastAPI serves the statically exported frontend.
 
@@ -66,7 +66,7 @@ SalesCast is organised as two cooperating applications.
                                     backend/data/ (CSV, uploads)     backend/models/ (joblib)
 ```
 
-**Backend.** The FastAPI application is organised into focused modules: configuration (`config`), data loading and validation (`data`), analytics computation (`analytics`), model training and inference (`ml`), and shared application state (`state`). On startup, the application state resolves the dataset (generating the sample data if needed), then loads the persisted model or trains a new one.
+**Backend.** The FastAPI application is organised into focused modules: configuration (`config`), data loading and validation (`data`), analytics computation (`analytics`), model training and inference (`ml`), and shared application state (`state`). On startup, the application state resolves the dataset (generating sample data if needed), then loads the persisted model or trains a new one.
 
 **Frontend.** The Next.js application uses the App Router. All backend access is centralised in a single typed client (`src/lib/api.ts`), and the API response shapes are mirrored as TypeScript interfaces.
 
