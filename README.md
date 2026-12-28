@@ -50,7 +50,7 @@ The application ships with a generated sample dataset in the style of the well-k
 
 ## 3. Architecture
 
-SalesCast is organised as two cooperating applications.
+SalesCast is organised as two co-operating applications.
 
 ```
 +---------------------+        HTTP / JSON         +-------------------------+
