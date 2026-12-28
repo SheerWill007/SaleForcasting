@@ -1,4 +1,4 @@
-# SalesCast
+﻿# SalesCast
 
 SalesCast is a full-stack sales forecasting and analytics platform. A FastAPI backend ingests transactional sales data, trains and serves a forecasting model, and exposes analytics through a documented REST API. A Next.js frontend presents the results as an interactive dashboard. The system can be run as two separate development servers, or packaged as a single deployable unit in which FastAPI serves the statically exported frontend.
 
@@ -230,7 +230,7 @@ The backend exposes a REST API under the `/api` prefix. The authoritative, alway
 | OpenAPI schema (machine-readable) | `/openapi.json` |
 | Health check | `/api/health` |
 
-The health endpoint returns a successful response once the application has started and is suitable for use as a container or load balancer health probe. The API covers dataset summary and analytics, forecasting, model evaluation, and data upload. Because the documentation is generated directly from the route definitions, it cannot drift out of date with the implementation.
+The health endpoint returns a successful response once the application has started and is suitable for use as a container or load balancer health probe. The API covers dataset summary and analytics, forecasting, model evaluation, and data upload. Because the documentation is generated directly from the route definitions, it stays in sync with the implementation automatically.
 
 In development, the Swagger interface is reachable through the frontend origin (`http://localhost:3000/docs`) as well as directly on the backend, because the development server proxies it.
 
