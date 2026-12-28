@@ -1,4 +1,4 @@
-# SalesCast
+﻿# SalesCast
 
 SalesCast is a full-stack sales forecasting and analytics platform. A FastAPI backend ingests transactional sales data, trains and serves a forecasting model, and exposes analytics through a documented REST API. A Next.js frontend presents the results as an interactive dashboard. The system can be run as two separate development servers, or packaged as a single deployable unit in which FastAPI serves the statically exported frontend.
 
@@ -242,7 +242,7 @@ In development, the Swagger interface is reachable through the frontend origin (
 
 **Design decisions and limitations.** Users should interpret forecasts with the following in mind:
 
-- Forecast accuracy depends directly on the quantity, regularity and quality of the training data. The bundled sample dataset is synthetic and is intended to demonstrate the system, not to represent any real business.
+- Forecast accuracy depends directly on the quantity, regularity, and quality of the training data. The bundled sample dataset is synthetic and is intended to demonstrate the system, not to represent any real business.
 - Forecasts are statistical estimates, not guarantees. They do not account for events absent from the training history, such as promotions, supply disruptions or market shocks.
 - The model should be evaluated on the organisation's own data before any forecast is used to inform a business decision.
 
