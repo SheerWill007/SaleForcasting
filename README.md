@@ -1,4 +1,4 @@
-# SalesCast
+﻿# SalesCast
 
 SalesCast is a full-stack sales forecasting and analytics platform. A FastAPI backend ingests transactional sales data, trains and serves a forecasting model, and exposes analytics through a documented REST API. A Next.js frontend presents the results as an interactive dashboard. The system can be run as two separate development servers, or packaged as a single deployable unit in which FastAPI serves the statically exported frontend.
 
@@ -191,7 +191,7 @@ Note that the sample dataset is not baked into the image. On the first container
 
 ## 8. Configuration
 
-All configuration is supplied through environment variables. Every variable has a sensible default, so none is required for local development.
+All configuration is supplied through environment variables. Every variable has a sensible default, so none is required for a standard local development setup.
 
 | Variable | Component | Default | Description |
 |---|---|---|---|
