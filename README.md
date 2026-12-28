@@ -1,4 +1,4 @@
-# SalesCast
+﻿# SalesCast
 
 SalesCast is a full-stack sales forecasting and analytics platform. A FastAPI backend ingests transactional sales data, trains and serves a forecasting model, and exposes analytics through a documented REST API. A Next.js frontend presents the results as an interactive dashboard. The system can be run as two separate development servers, or packaged as a single deployable unit in which FastAPI serves the statically exported frontend.
 
@@ -187,7 +187,7 @@ The Compose definition publishes port 8000 and mounts two named volumes so that 
 
 To remove the containers while retaining the volumes, run `docker compose down`. To remove the volumes as well and force a clean retrain, run `docker compose down -v`.
 
-Note that the sample dataset is not baked into the image. On the first container start, the backend generates it and trains the model, so the first start is slower than subsequent ones.
+Note that the sample dataset is not baked into the image. On the first container start, the backend generates it and trains the model, so the initial start is noticeably slower than subsequent ones.
 
 ## 8. Configuration
 
